@@ -16,6 +16,7 @@ import {
   Target,
   Wand2,
 } from "lucide-react";
+import Link from "next/link";
 
 const whatsappUrl = "https://wa.me/6281239313700";
 const emailUrl = "mailto:hello@libingkun.com";
@@ -75,6 +76,7 @@ export default function Home() {
             <a href="#services">服务项目</a>
             <a href="#workflow">运营流程</a>
             <a href="#contact">联系咨询</a>
+            <Link href="/privacy">隐私政策</Link>
           </div>
           <a className="navAction" href={whatsappUrl} target="_blank" rel="noreferrer">
             <MessageCircle size={18} aria-hidden="true" />
@@ -287,6 +289,10 @@ export default function Home() {
             <Mail size={16} aria-hidden="true" />
             hello@libingkun.com
           </a>
+          <Link href="/privacy">
+            <ShieldCheck size={16} aria-hidden="true" />
+            Privacy Notice / 隐私政策
+          </Link>
         </div>
       </footer>
     </main>
